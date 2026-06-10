@@ -42,3 +42,26 @@ socket.on("jugadores",(jugadores)=>{
     });
 
 });
+
+
+socket.on("ganador",(nombre)=>{
+
+    alert("🏆 Ganador: " + nombre);
+
+});
+
+document
+.getElementById("reiniciar")
+.addEventListener("click",()=>{
+
+    console.log("Reiniciar presionado");
+
+    socket.emit("reiniciar");
+
+});
+
+socket.on("partidaReiniciada",()=>{
+
+    location.reload();
+
+});
