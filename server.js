@@ -183,16 +183,15 @@ io.on("connection", (socket) => {
 
 });
 
+const PORT =
+process.env.PORT || 3000;
+
 server.listen(
-    3000,
+    PORT,
     () => {
 
         console.log(
-            "Servidor iniciado"
-        );
-
-        console.log(
-            "http://localhost:3000"
+            `Servidor iniciado en puerto ${PORT}`
         );
 
     }
